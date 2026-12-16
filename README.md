@@ -12,5 +12,6 @@ IT student at Elsewedy University of Technology.
 | Project | What it does | Stack |
 | --- | --- | --- |
 | [cet361-ospf-fault-engine](https://github.com/meshmagdy/cet361-ospf-fault-engine) | Reads Cisco IOS `show` output and syslog evidence from a Packet Tracer topology and diagnoses OSPF faults, ranked by root cause, with the exact fix commands. Validated against six injected fault scenarios. | Python, Streamlit, SQLite |
+| [netzone-network-project](https://github.com/meshmagdy/netzone-network-project) | Cisco Packet Tracer network project (NetZone). | Cisco Packet Tracer |
 
 Reach me at mohamedmagdytech01@gmail.com
